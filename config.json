@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "pantsbuild/actions",
+    "synced_tag": "v11",
+    "synced_commit": "0aaef864bd133c4055feb6adad0bfdce0de1c2e4",
+    "archived": false
+  }
+}
